@@ -26,6 +26,39 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&family=Oswald:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css?v=5">
+<!-- 2027 -->
+<script>
+/* Diseño 2027: abierta desde la app usa lo que la app decida (d27=1); sola, entra el 1 de enero de 2027. */
+(function(){ try{ var q=new URLSearchParams(location.search), d=q.get("desde")==="app"&&q.has("d27") ? q.get("d27")==="1" : Date.now()>=new Date(2027,0,1).getTime();
+  if(d) document.documentElement.classList.add("v27"); }catch(e){} })();
+</script>
+<style>
+/* ══════════ Diseño 2027 ══════════ Mismo sistema que el cotizador. Sin html.v27 no cambia nada; al imprimir tampoco. */
+@media screen{
+html.v27{--line27:#dfe3ea;--tinte:#e8effe;--sombra-mos:none;--accent:#2B6EF2;--f-num:var(--f-titulo)}
+html.v27:not([data-theme="dark"]){--bg:#fff;--card:#fff;--text:#12151c;--muted:#5c6472;--border:#dfe3ea;--s27:#eef1f6;--suave:#eef1f6;--ok:#14794a;--bad:#c9281f}
+html.v27[data-theme="dark"]{--s27:#1a1f2a;--line27:#2a2f3b;--tinte:#1b2a4d;--card:#0d0f14;--muted:#a0a8b6;--border:#2a2f3b}
+.v27 body{background:var(--bg);color:var(--text);font-family:var(--f-texto)}
+.v27 .vh{border-bottom:0}.v27 .vh-marca{color:var(--text);letter-spacing:0;text-transform:none;font-size:18px}
+.v27 .vh-portal{background:var(--s27);color:var(--text);border-radius:12px}.v27 .vh-tema{border:0;background:var(--s27);border-radius:12px}
+.v27 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* ── Evaluaciones ── */
+.v27 nav{border-bottom:0;background:var(--suave);border-radius:14px;padding:4px;margin:0 16px 8px;max-width:608px}
+@media(min-width:640px){.v27 nav{margin:0 auto 8px}}
+.v27 nav button{border:0;border-radius:11px;min-height:46px;font-weight:600;color:var(--text)}.v27 nav button.active{background:var(--card);color:var(--text);box-shadow:0 1px 4px rgba(18,21,28,.2)}
+.v27 .card{border:0;border-bottom:1px solid var(--line27);border-radius:0;padding:18px 0;margin:0}
+.v27 .card h2{font-size:22px;letter-spacing:0;text-transform:none}
+.v27 label{text-transform:none;letter-spacing:0;font-size:14px;color:var(--text)}
+.v27 .criterio{background:none;border:0;border-bottom:1px solid var(--line27);border-radius:0;padding:14px 0}
+.v27 .escala button{border:0;background:var(--suave);border-radius:9px;font-family:var(--f-texto)}.v27 .escala button.sel{background:var(--accent);color:#fff}
+.v27 button.primary{border-radius:14px;box-shadow:none}.v27 button.secondary{border-radius:12px;border:0;background:var(--suave)}.v27 button.danger{border-radius:12px}
+.v27 .califgen{background:none;border:0;color:var(--text);font-size:54px;text-align:left;padding:14px 0}.v27 .califgen span:first-child{text-transform:none;letter-spacing:0;font-size:14px}
+.v27 .listo .calif{color:var(--text)}.v27 .pill,.v27 .criterio .peso{font-family:var(--f-texto)}
+.v27 table.hist th{text-transform:none;letter-spacing:0;font-size:12.5px}
+.v27 .resumen-res,.v27 .resultados{border:0;background:var(--suave)}.v27 .resultados .resumen-res{background:none}
+}
+</style>
+<!-- /2027 -->
 </head>
 <body>
 
