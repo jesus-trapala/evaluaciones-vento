@@ -28,8 +28,8 @@
 <link rel="stylesheet" href="css/styles.css?v=5">
 <!-- 2027 -->
 <script>
-/* Diseño 2027: abierta desde la app usa lo que la app decida (d27=1); sola, entra el 1 de enero de 2027. */
-(function(){ try{ var q=new URLSearchParams(location.search), d=q.get("desde")==="app"&&q.has("d27") ? q.get("d27")==="1" : Date.now()>=new Date(2027,0,1).getTime();
+/* Diseño 2027: abierta desde la app usa lo que la app decida (d27=1); sola, entra el 31 de diciembre de 2026. */
+(function(){ try{ var q=new URLSearchParams(location.search), d=q.get("desde")==="app"&&q.has("d27") ? q.get("d27")==="1" : Date.now()>=new Date(2026,11,31).getTime();
   if(d) document.documentElement.classList.add("v27"); }catch(e){} })();
 </script>
 <style>
